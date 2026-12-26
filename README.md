@@ -1,4 +1,4 @@
-# Hi, I'm Hossam Shahhat 👋
+# Hi, I'm Hossam Ahmed Shahhat Mohamed👋
 
 **Third-year Information Engineering Technology (IET) student at GIU Berlin**  
 **Electronics • Embedded Systems • Photonics • Communications**
