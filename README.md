@@ -1,40 +1,28 @@
 # Hi, I'm Hossam Ahmed 👋
 
-**3rd-Year Information Engineering Technology (IET) Student at GIU Berlin | Electronics • Embedded Systems • Photonics**
+I'm a third-year **Information Engineering Technology** student at GIU Berlin on a full scholarship. I build embedded systems and optical instruments, from register-level drivers to laser links. I also work on PCB layout automation with Python and KiCad.
 
-I am a scholarship student in Berlin with a strong interest in **electronics, embedded systems, optical communications, and photonics**. I enjoy building practical systems that connect hardware, low-level programming, and communication concepts.
+## Engineering projects
 
-My background also includes **C/C++, Java, Python, data structures & algorithms, AI, and computer vision**, which I continue to use when they are useful for engineering projects.
+| Project | What I worked on |
+| --- | --- |
+| [STM32F401 Drivers](https://github.com/hossaamwer/STM32F401-Drivers) | Wrote register-level GPIO, SPI, I²C and USART drivers in C for the Arm Cortex-M4. |
+| [Free-Space Optical Communication](https://github.com/hossaamwer/free-space-optical-communication) | Built a 20 kbit/s laser link between two microcontrollers using on-off keying and a photodiode receiver. |
+| [Optical Vibration Sensing](https://github.com/hossaamwer/optical-vibration-sensing) | Used reflected laser light and FFT analysis to measure a ruler’s vibration frequency dropping from 16 Hz to 14 Hz when I added a €2 coin. |
+| [BJT Device Simulation](https://github.com/hossaamwer/BJT-TCAD) | Modeled an NPN transistor with my team in Silvaco Victory Device and simulated a common-emitter amplifier with a gain of −73 V/V at 10 MHz. |
+| [SEPSIS-PIC](https://github.com/hossaamwer/SEPSIS-PIC-Microring-Biosensor) | Modeled a silicon nitride microring biosensor array in MATLAB and studied how temperature drift and noise affect its readings. |
+| [Bearing Fault Analysis](https://github.com/hossaamwer/bearing-fault-signal-processing) | Compared vibration spectra from healthy and faulty bearings using Python and the CWRU dataset. |
 
-## 🔧 Current Focus
+## Other projects
 
-- 🔭 **Optical Systems:** building projects in free-space optical communication and non-contact optical sensing.
-- ⚙️ **Embedded Systems:** working with STM32, Arduino, and ESP32, with a focus on timing, interfaces, and hardware/software integration.
-- 💡 **Electronics & Photonics:** developing my knowledge in semiconductors, optics, communication engineering, and practical photonic systems.
-- 📚 **Core Computer Science:** strong foundation in C++, Java, object-oriented programming, data structures, algorithms, and Python.
+[Clans of the Eclipse](https://github.com/hossaamwer/Clans-of-the-Eclipse) · [Air Canvas Pro](https://github.com/hossaamwer/gesture-controlled-whiteboard) · [Convolution Effects](https://github.com/hossaamwer/Convolution-Effects-Audio-Image) · [C++ Data Structures & Algorithms](https://github.com/hossaamwer/cpp-dsa-capstone)
 
-## 🧩 Projects
+## Tools
 
-- **[Free-Space Optical Communication Link](https://github.com/hossaamwer/free-space-optical-communication)** — laser-based digital data transmission using OOK, embedded timing, photodetection, and message reconstruction.
-- **[Optical Vibration Sensing](https://github.com/hossaamwer/optical-vibration-sensing)** — non-contact vibration sensing using reflected laser light, photodetection, and frequency-domain analysis.
-- **Clans of the Eclipse** — team-built Java/JavaFX strategy game with game logic, GUI, save/load, animations, and an **AI gameplay component**.
-- **[Air Canvas Pro](https://github.com/hossaamwer/gesture-controlled-whiteboard)** — real-time gesture-controlled digital workspace using computer vision and machine learning.
-- **[C++ Data Structures & Algorithms](https://github.com/hossaamwer/cpp-dsa-capstone)** — implementations and problem-solving from university coursework.
+- **Electronics and embedded systems** — C, C++, STM32, AVR, Arduino, ESP32, KiCad, LTspice
+- **Simulation and signal processing** — Silvaco Victory, MATLAB, Python, NumPy, Matplotlib
+- **Software and computer vision** — Java, JavaFX, OpenCV, MediaPipe, PyTorch, Git
 
-## 🛠️ Skills & Tools
+## Connect
 
-**Electronics & Embedded**  
-C · C++ · Embedded Systems · STM32 · Arduino · ESP32 · LTspice · Git
-
-**Photonics & Communications**  
-Optics · Optical Communication · Optical Sensing · OOK Modulation · Photodetection · Digital Communications
-
-**Programming & Software**  
-Java · JavaFX · Python · Object-Oriented Programming · Data Structures & Algorithms · Flask · JavaScript
-
-**AI & Computer Vision**  
-PyTorch · OpenCV · MediaPipe · NumPy · Pandas · Matplotlib
-
-## 📫 Connect
-
-[LinkedIn](https://www.linkedin.com/in/hossam-ahmed-388499381/)
+[LinkedIn](https://www.linkedin.com/in/hossam-ahmed-388499381/) · [XING](https://www.xing.com/profile/HossamAhmedShahhat_Mohamed)
